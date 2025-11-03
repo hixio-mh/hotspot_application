@@ -16,7 +16,7 @@
   <description>hotspot-application</description>
   <properties>
     <java.version>1.8</java.version>
-    <mssql.jdbc.version>9.2.1.jre8</mssql.jdbc.version>
+    <mssql.jdbc.version>10.2.4.jre8</mssql.jdbc.version>
     <hibernate.version>6.0.0.Alpha7</hibernate.version>
   </properties>
   <dependencies>
